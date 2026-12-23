@@ -1,2 +1,2 @@
-# former
+# farmer
 smart irrigation system
